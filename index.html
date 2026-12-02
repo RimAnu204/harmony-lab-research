@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07131f" />
+    <meta
+      name="description"
+      content="Harmony Lab is an interactive research experience exploring how solo and harmonized music shape mood, stress and musical perception."
+    />
+    <title>Harmony Lab — Music, emotion and you</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#home" data-route="home" aria-label="Harmony Lab home">
+        <svg class="brand-mark" viewBox="0 0 52 32" aria-hidden="true">
+          <path d="M2 16h6l4-11 7 22 7-18 6 14 5-10 5 3h8" />
+        </svg>
+        <span>Harmony Lab</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#assessment" data-route="assessment">Assessment</a>
+        <a href="#game" data-route="game">Sound Lab</a>
+        <a href="#research" data-route="research">Research Hub</a>
+        <a href="#dashboard" data-route="dashboard">Dashboard</a>
+      </nav>
+      <button class="button button-small header-cta" data-start-assessment>Start assessment</button>
+    </header>
+
+    <main id="main-content">
+      <section class="page is-active" data-page="home">
+        <section class="hero section-shell">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="live-dot"></span> Interactive research prototype</p>
+            <h1>Listen closely.<br /><em>Learn what changes.</em></h1>
+            <p class="hero-lede">
+              A guided music-emotion assessment that compares solo and harmonized
+              arrangements, explains your response, and builds a transparent listening profile.
+            </p>
+            <div class="button-row">
+              <button class="button" data-start-assessment>Begin the experience</button>
+              <button class="button button-ghost" data-route="game">Open the Sound Lab</button>
+              <button class="text-button" data-route="research">Explore the full analysis</button>
+            </div>
+            <p class="fine-print">15–20 minutes · Headphones recommended · Anonymous by design</p>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Animated visualization of layered musical responses">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="sound-card sound-card-main">
+              <div class="sound-card-top">
+                <span class="pill">Harmonized</span>
+                <span class="mono">02:18</span>
+              </div>
+              <div class="waveform" aria-hidden="true">
+                <i style="--h:28%"></i><i style="--h:48%"></i><i style="--h:75%"></i>
+                <i style="--h:42%"></i><i style="--h:88%"></i><i style="--h:64%"></i>
+                <i style="--h:38%"></i><i style="--h:72%"></i><i style="--h:95%"></i>
+                <i style="--h:55%"></i><i style="--h:34%"></i><i style="--h:80%"></i>
+                <i style="--h:46%"></i><i style="--h:68%"></i><i style="--h:31%"></i>
+                <i style="--h:58%"></i><i style="--h:86%"></i><i style="--h:44%"></i>
+              </div>
+              <div class="sound-meta"><span>Layered texture</span><strong>Fullness +0.65</strong></div>
+            </div>
+            <div class="mini-card mini-card-mood">
+              <span>Mood response</span><strong>+0.41</strong><small>Harmony − solo</small>
+            </div>
+            <div class="mini-card mini-card-profile">
+              <div class="profile-ring"><span>10</span></div>
+              <div><strong>listening sequences</strong><small>counterbalanced design</small></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="evidence-band">
+          <div class="section-shell stat-grid">
+            <article><strong>10</strong><span>presentation sequences</span></article>
+            <article><strong>7</strong><span>measured outcomes</span></article>
+            <article><strong>5</strong><span>listening excerpts</span></article>
+            <article><strong>5</strong><span>supported outcomes</span></article>
+          </div>
+        </section>
+
+        <section class="section-shell narrative-section">
+          <div class="section-intro reveal">
+            <p class="eyebrow">The experience</p>
+            <h2>From first feeling to a listening profile.</h2>
+            <p>Every stage has a purpose: establish a baseline, listen without condition labels, capture the response, then explain the pattern.</p>
+          </div>
+          <div class="journey-grid">
+            <article class="journey-card reveal">
+              <span class="journey-icon">01</span>
+              <h3>Set your baseline</h3>
+              <p>Tell us how you feel now and what you want from the listening session.</p>
+            </article>
+            <article class="journey-card reveal">
+              <span class="journey-icon">02</span>
+              <h3>Listen blind</h3>
+              <p>Hear matched solo and harmonized excerpts in a counterbalanced order.</p>
+            </article>
+            <article class="journey-card reveal">
+              <span class="journey-icon">03</span>
+              <h3>Map the response</h3>
+              <p>Rate mood, stress, enjoyment, tension, fullness and emotional intensity.</p>
+            </article>
+            <article class="journey-card journey-card-accent reveal">
+              <span class="journey-icon">04</span>
+              <h3>Receive your report</h3>
+              <p>See the evidence behind your preference and get transparent recommendations.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="finding-feature section-shell">
+          <div class="finding-chart reveal">
+            <div class="finding-axis"><span>Solo</span><span>Harmonized</span></div>
+            <div class="finding-bars">
+              <div class="finding-bar solo-bar" style="--value:57%"><span>4.01</span></div>
+              <div class="finding-bar harmony-bar" style="--value:67%"><span>4.66</span></div>
+            </div>
+            <p>Mean perceived fullness · 1–7 scale</p>
+          </div>
+          <div class="finding-copy reveal">
+            <p class="eyebrow">What the data support</p>
+            <h2>Harmony made the arrangements feel fuller.</h2>
+            <p>
+              In the prospective analysis, harmonized arrangements produced a
+              <strong>+0.65 point</strong> fullness effect, with a 95% confidence interval from
+              0.48 to 0.82. This result remained significant after correction for seven comparisons.
+            </p>
+            <button class="text-button" data-route="research">Read the complete evidence</button>
+          </div>
+        </section>
+
+        <section class="section-shell research-preview">
+          <div class="section-intro reveal">
+            <p class="eyebrow">Open research</p>
+            <h2>Methods, results and resources—together.</h2>
+          </div>
+          <div class="resource-preview-grid">
+            <article class="resource-preview-card reveal">
+              <span class="resource-type">METHOD</span><h3>Study protocol</h3>
+              <p>Within-participant design, counterbalancing, measures and analysis decisions.</p>
+            </article>
+            <article class="resource-preview-card reveal">
+              <span class="resource-type">DATA</span><h3>Prospective tables</h3>
+              <p>Analysis tables, outcome definitions and a searchable variable codebook.</p>
+            </article>
+            <article class="resource-preview-card reveal">
+              <span class="resource-type">CODE</span><h3>Reproducible analysis</h3>
+              <p>Executed notebook, result tables, publication figures and linked research papers.</p>
+            </article>
+          </div>
+          <button class="button button-secondary" data-route="research">Open the Research Hub</button>
+        </section>
+
+        <section class="cta-section">
+          <div class="section-shell cta-inner reveal">
+            <div><p class="eyebrow">Ready when you are</p><h2>Hear the difference. See your pattern.</h2></div>
+            <button class="button button-light" data-start-assessment>Start assessment</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="page page-contained" data-page="assessment">
+        <div class="assessment-header">
+          <div>
+            <p class="eyebrow">Guided listening assessment</p>
+            <h1>Your music response</h1>
+          </div>
+          <span class="prototype-badge">Prototype mode</span>
+        </div>
+        <div id="assessmentApp" class="assessment-shell" aria-live="polite"></div>
+      </section>
+
+      <section class="page page-contained game-page" data-page="game">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">Consonance laboratory</p>
+            <h1>Build a sound. Hear its tension.</h1>
+            <p>Select two to four notes, play your chord, and see how its interval structure contributes to a more consonant, mixed, or dissonant sound.</p>
+          </div>
+          <div class="game-score-card consonance-dial" aria-live="polite">
+            <span>Consonance score</span>
+            <strong id="consonanceScore">—</strong>
+            <small id="consonanceLabel">Choose your notes</small>
+          </div>
+        </div>
+
+        <div class="game-layout">
+          <section class="ear-game sound-builder" aria-labelledby="gamePrompt">
+            <div class="game-meta"><span>Interactive chord builder</span><span>Choose 2–4 notes</span></div>
+            <div class="tone-visual" id="toneVisual" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <p class="game-kicker">Your sound</p>
+            <h2 id="gamePrompt">Choose notes from the keyboard</h2>
+            <p class="game-instruction">Every selected note sounds at the same time. Try a major chord, a tight cluster, or your own combination.</p>
+
+            <div class="selected-notes" id="selectedNotes" aria-live="polite"><span>No notes selected</span></div>
+            <div class="note-keyboard" id="noteKeyboard" aria-label="Two-octave note keyboard"></div>
+
+            <div class="builder-actions">
+              <button class="listen-button" id="playChord" type="button" disabled>
+              <span class="listen-icon">▶</span>
+                <span><strong>Play my sound</strong><small id="chordPlayStatus">30-second organ-like synthesizer</small></span>
+              </button>
+              <button class="button button-secondary" id="randomChord" type="button">Surprise me</button>
+              <button class="text-button" id="clearChord" type="button">Clear notes</button>
+            </div>
+
+            <div class="game-feedback chord-analysis" id="chordAnalysis" role="status" aria-live="polite">
+              <strong>Your analysis will appear here</strong>
+              Select at least two notes. The tool will inspect every interval inside your sound.
+            </div>
+            <div class="interval-breakdown" id="intervalBreakdown" hidden></div>
+          </section>
+
+          <aside class="game-theory">
+            <p class="eyebrow">What you are learning</p>
+            <h2>Why the notes sound blended or tense</h2>
+            <div class="theory-item"><span class="theory-swatch consonant-swatch"></span><div><strong>Consonant intervals</strong><p>Simple frequency relationships often blend more smoothly, such as octaves, fifths and thirds.</p></div></div>
+            <div class="theory-item"><span class="theory-swatch dissonant-swatch"></span><div><strong>Dissonant intervals</strong><p>Closely spaced or complex relationships can create beating, roughness, tension or a pull toward resolution.</p></div></div>
+            <div class="theory-note"><strong>Instrument used</strong><p>The player uses a neutral, organ-like browser synthesizer made from sine and triangle waves. It is not a recording of a piano, guitar or flute. Every selected note receives the same timbre so the interval relationships remain the main comparison.</p></div>
+            <div class="theory-note"><strong>Research caution</strong><p>The score estimates interval-level consonance. Voicing, timbre, loudness, culture, training and musical context can change the experience, so listen to your sound as well as reading the label.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page page-contained" data-page="research">
+        <div class="research-hero">
+          <div>
+            <p class="eyebrow">Research Hub</p>
+            <h1>Every claim should lead back to evidence.</h1>
+            <p>Explore the study design, visual results, limitations, literature and reproducibility resources behind Harmony Lab.</p>
+          </div>
+        </div>
+
+        <div class="research-tabs" role="tablist" aria-label="Research sections">
+          <button class="is-active" role="tab" data-research-tab="overview">Overview</button>
+          <button role="tab" data-research-tab="method">Method</button>
+          <button role="tab" data-research-tab="findings">Findings</button>
+          <button role="tab" data-research-tab="resources">Resources</button>
+          <button role="tab" data-research-tab="ethics">Ethics & limits</button>
+        </div>
+
+        <div class="research-panel is-active" data-research-panel="overview">
+          <div class="research-grid">
+            <article class="research-main-card">
+              <p class="eyebrow">Research question</p>
+              <h2>How do harmonized arrangements, compared with matched solo arrangements, influence immediate emotional response and musical perception?</h2>
+              <p>The prospective experiment uses flute and guitar, each presented as a solo and a harmonized arrangement. A fifth vocal-harmony excerpt is descriptive because it has no matched solo control.</p>
+            </article>
+            <article class="research-side-card">
+              <span>Study structure</span><strong>Paired</strong><small>within-listener comparison</small>
+            </article>
+            <article class="research-side-card">
+              <span>Listening material</span><strong>5</strong><small>music excerpts</small>
+            </article>
+          </div>
+          <div class="hypothesis-list">
+            <article><span class="status supported">Supported result</span><h3>Perceived fullness</h3><p>Expected harmony effect +0.65; Holm-adjusted p&lt;.001.</p></article>
+            <article><span class="status supported">Supported result</span><h3>Valence & enjoyment</h3><p>Expected effects +0.41 and +0.38; both survive correction.</p></article>
+            <article><span class="status supported">Supported result</span><h3>Stress & intensity</h3><p>Expected stress change −0.38 and intensity effect +0.46; both survive correction.</p></article>
+            <article><span class="status inconclusive">Inconclusive</span><h3>Arousal & tension</h3><p>Neither effect survives correction across seven outcomes.</p></article>
+          </div>
+        </div>
+
+        <div class="research-panel" data-research-panel="method">
+          <div class="method-timeline">
+            <article><span>01</span><div><h3>Intake and baseline</h3><p>Music background, listening context, and pre-clip valence, arousal and stress.</p></div></article>
+            <article><span>02</span><div><h3>Counterbalanced listening</h3><p>Five excerpts ordered through ten presentation sequences, with about 30 seconds of playback per excerpt.</p></div></article>
+            <article><span>03</span><div><h3>Post-clip measurement</h3><p>Repeated affect ratings plus enjoyment, tension, fullness, intensity, emotions and free text.</p></div></article>
+            <article><span>04</span><div><h3>Paired inference</h3><p>Harmony-minus-solo participant contrasts, 95% CIs, Cohen’s dz, Wilcoxon checks and Holm correction.</p></div></article>
+          </div>
+          <aside class="method-note"><strong>Primary estimand</strong><code>mean(harmonized) − mean(solo)</code><p>Each participant contributes one paired contrast, preventing clip rows from being treated as independent people.</p></aside>
+        </div>
+
+        <div class="research-panel" data-research-panel="findings">
+          <div class="figure-grid">
+            <figure><img src="assets/figures/primary_forest_plot.png" alt="Forest plot of prospective harmony effects with confidence intervals" /><figcaption><strong>Primary effects</strong><span>Five of seven outcomes survive Holm correction.</span></figcaption></figure>
+            <figure><img src="assets/figures/clip_response_profile.png" alt="Response profile for each music excerpt" /><figcaption><strong>Clip-response profiles</strong><span>Affect and perception vary by texture and instrument.</span></figcaption></figure>
+            <figure><img src="assets/figures/instrument_effect_heatmap.png" alt="Heatmap of instrument-specific harmony effects" /><figcaption><strong>Instrument-specific effects</strong><span>Effects are compared separately for flute and guitar.</span></figcaption></figure>
+            <figure><img src="assets/figures/emotion_frequencies.png" alt="Emotion selection frequencies" /><figcaption><strong>Emotion selections</strong><span>Emotion frequencies across the five excerpts.</span></figcaption></figure>
+          </div>
+          <section class="training-study" aria-labelledby="trainingStudyTitle">
+            <div class="training-study-heading">
+              <p class="eyebrow">Exploratory moderator study</p>
+              <h2 id="trainingStudyTitle">Years of musical training do not show a reliable dose-response pattern</h2>
+              <p>The report and notebook compare each listener's harmony-minus-solo effect across five ordered training bands. Training was observed rather than assigned, so this analysis does not support causal claims.</p>
+            </div>
+            <div class="training-study-grid">
+              <article>
+                <h3>Training groups</h3>
+                <table>
+                  <thead><tr><th>Training duration</th><th>Profiles</th></tr></thead>
+                  <tbody>
+                    <tr><td>None</td><td>40</td></tr>
+                    <tr><td>Under 1 year</td><td>23</td></tr>
+                    <tr><td>1–3 years</td><td>23</td></tr>
+                    <tr><td>4–6 years</td><td>8</td></tr>
+                    <tr><td>7+ years</td><td>6</td></tr>
+                  </tbody>
+                </table>
+              </article>
+              <article class="training-result">
+                <span class="status inconclusive">Exploratory</span>
+                <h3>Statistical reading</h3>
+                <p>Enjoyment differs across the five groups before correction (<em>p</em> = .028), but the result is not supported after Holm correction (<em>p</em> = .196).</p>
+                <p>All ordered trend correlations are small (|ρ| ≤ .096). The exploratory analysis therefore gives no reliable evidence that more training steadily strengthens or weakens the harmony effect.</p>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <div class="research-panel" data-research-panel="resources">
+          <div class="resource-toolbar">
+            <label><span class="sr-only">Search resources</span><input id="resourceSearch" type="search" placeholder="Search resources, formats or topics" /></label>
+            <span id="resourceCount">13 resources</span>
+          </div>
+          <div class="resource-list" id="resourceList">
+            <section class="resource-group" data-resource-group>
+              <div class="resource-group-heading">
+                <p class="eyebrow">Downloads</p>
+                <h2>Project files and analysis</h2>
+                <p>Use the code-only notebook, aggregate result tables, codebook and figures to inspect or reproduce the prospective analysis.</p>
+              </div>
+            <a class="resource-row" data-resource="prospective analysis notebook code reproducibility interpretations explanations" href="assets/resources/Music_Harmony_Study_Prospective_Analysis.ipynb" download><span class="file-icon">IPYNB</span><div><strong>Explained analysis notebook</strong><small>Code-only workflow with result-by-result Markdown interpretations and the training-years study</small></div><em>Notebook</em></a>
+            <a class="resource-row" data-resource="prospective methods assumptions readme" href="assets/resources/METHODOLOGY_README.md" target="_blank"><span class="file-icon">MD</span><div><strong>Methods and interpretation safeguards</strong><small>Assumptions, age allocation and interpretation limits</small></div><em>Methods</em></a>
+            <a class="resource-row" data-resource="primary statistical prospective results csv" href="assets/data/prospective_primary_results.csv" download><span class="file-icon">CSV</span><div><strong>Prospective primary result table</strong><small>Effect estimates, confidence intervals and corrected p-values</small></div><em>Results</em></a>
+            <a class="resource-row" data-resource="training years moderator kruskal wallis spearman holm results" href="assets/resources/training_year_analysis.zip" download><span class="file-icon">ZIP</span><div><strong>Training-years analysis tables</strong><small>Group counts, descriptives, omnibus tests and ordered trends</small></div><em>Results</em></a>
+            <a class="resource-row" data-resource="presentation report latex slides pdf research" href="assets/resources/Harmony_Study_Research_Presentation.pdf" target="_blank"><span class="file-icon">PDF</span><div><strong>Research presentation</strong><small>Current 39-slide report synchronized with the notebook and Research Hub</small></div><em>Report</em></a>
+            <a class="resource-row" data-resource="codebook variables scales pdf" href="assets/resources/Music_Harmony_Codebook.pdf" target="_blank"><span class="file-icon">PDF</span><div><strong>Study codebook</strong><small>Variables, scales and interpretation</small></div><em>Methods</em></a>
+            <a class="resource-row" data-resource="figures charts gallery png prospective analysis" href="assets/figures/primary_forest_plot.png" target="_blank"><span class="file-icon">PNG</span><div><strong>Prospective figure gallery</strong><small>High-resolution visualizations from the executed analysis</small></div><em>Figures</em></a>
+            </section>
+            <section class="resource-group literature-group" data-resource-group>
+              <div class="resource-group-heading">
+                <p class="eyebrow">Literature</p>
+                <h2>Research papers to refer</h2>
+                <p>Direct links to the peer-reviewed studies used to frame harmony, consonance, emotional response and stress recovery.</p>
+              </div>
+            <a class="resource-row" data-resource="paper literature harmony emotion culture Athanasopoulos Eerola Lahdelma" href="https://doi.org/10.1371/journal.pone.0244964" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>Harmonic organisation and emotional expression</strong><small>Athanasopoulos et al. (2021) · PLOS ONE</small></div><em>Paper</em></a>
+            <a class="resource-row" data-resource="paper literature consonance preference age training Weiss Cirelli McDermott Trehub" href="https://doi.org/10.1037/xge0000680" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>Development of consonance preferences in Western listeners</strong><small>Weiss et al. (2020) · Journal of Experimental Psychology: General</small></div><em>Paper</em></a>
+            <a class="resource-row" data-resource="paper literature cultural familiarity expertise pleasantness tension Lahdelma Eerola" href="https://doi.org/10.1038/s41598-020-65615-8" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>Cultural familiarity, expertise and consonance</strong><small>Lahdelma &amp; Eerola (2020) · Scientific Reports</small></div><em>Paper</em></a>
+            <a class="resource-row" data-resource="paper literature music stress response Thoma cortisol autonomic" href="https://doi.org/10.1371/journal.pone.0070156" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>The effect of music on the human stress response</strong><small>Thoma et al. (2013) · PLOS ONE</small></div><em>Paper</em></a>
+            <a class="resource-row" data-resource="paper literature systematic review meta analysis music stress recovery Adiasto" href="https://doi.org/10.1371/journal.pone.0270031" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>Music listening and stress recovery</strong><small>Adiasto et al. (2022) · Systematic review and meta-analysis</small></div><em>Paper</em></a>
+            <a class="resource-row" data-resource="paper literature tonal dissonance valence brain Bravo Cross" href="https://doi.org/10.1002/hbm.24786" target="_blank" rel="noopener"><span class="file-icon">DOI</span><div><strong>Controlled tonal dissonance and emotional valence</strong><small>Bravo et al. (2020) · Human Brain Mapping</small></div><em>Paper</em></a>
+            </section>
+          </div>
+          <div class="privacy-callout"><strong>Privacy-safe public release</strong><p>Downloads include the methods, code-only analysis workflow, aggregate result tables, figures and literature. Row-level listener and response tables are intentionally withheld from this public repository.</p></div>
+        </div>
+
+        <div class="research-panel" data-research-panel="ethics">
+          <div class="ethics-grid">
+            <article><span>01</span><h3>Anonymous identifiers</h3><p>The prototype assigns random study IDs and never asks for a name or roll number.</p></article>
+            <article><span>02</span><h3>No clinical claims</h3><p>Results describe a listening session; they do not diagnose or treat stress, anxiety or other health conditions.</p></article>
+            <article><span>03</span><h3>Evidence status clearly labeled</h3><p>The prospective tables support analysis rehearsal and are not observations from recruited participants.</p></article>
+            <article><span>04</span><h3>Bounded inference</h3><p>Prospective assumptions, two matched instrument pairs and self-report measures limit generalization until a real preregistered study is completed.</p></article>
+          </div>
+          <div class="limitations-card"><h2>Interpret the manipulation correctly.</h2><p>“Harmonized” also introduces more simultaneous sound sources and texture density. The result is best described as an arrangement/texture effect, not pure harmony in isolation.</p></div>
+        </div>
+      </section>
+
+      <section class="page page-contained" data-page="dashboard">
+        <div class="dashboard-heading">
+          <div><p class="eyebrow">Researcher dashboard</p><h1>Prospective analysis snapshot</h1><p>Read-only summary of the study design and statistical results.</p></div>
+          <span class="last-updated">Analysis refreshed · 1 Dec 2026</span>
+        </div>
+        <div class="metric-grid">
+          <article><span>Measured outcomes</span><strong>7</strong><small>Holm-corrected inference</small></article>
+          <article><span>Listening excerpts</span><strong>5</strong><small>solo and harmonized material</small></article>
+          <article><span>Order design</span><strong>10</strong><small>counterbalanced sequences</small></article>
+          <article class="metric-accent"><span>Robust effect</span><strong>+0.65</strong><small>perceived fullness</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card dashboard-card-wide"><div class="card-heading"><div><span>Primary outcomes</span><h2>Harmony-minus-solo estimates</h2></div><span class="status supported">Holm corrected</span></div><img src="assets/figures/primary_forest_plot.png" alt="Primary effect-size forest plot" /></article>
+          <article class="dashboard-card"><div class="card-heading"><div><span>Study design</span><h2>Age and order balance</h2></div></div><img src="assets/figures/sample_and_order_balance.png" alt="Age and order balance charts" /></article>
+          <article class="dashboard-card"><div class="card-heading"><div><span>Preferences</span><h2>Matched choices</h2></div></div><img src="assets/figures/preference_patterns.png" alt="Solo and harmonized preference distributions" /></article>
+          <article class="dashboard-card dashboard-card-wide"><div class="card-heading"><div><span>Sample planning</span><h2>Power across sample sizes</h2></div><span class="status supported">Prospective</span></div><img src="assets/figures/power_curves.png" alt="Prospective power curves" /></article>
+        </div>
+        <div class="dashboard-actions">
+          <a class="button button-secondary" href="assets/data/prospective_primary_results.csv" download>Download result table</a>
+          <button class="text-button" data-route="research" data-open-research="resources">Open all resources</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand"><strong>Harmony Lab</strong><span>Music perception research, made understandable.</span></div>
+      <div class="footer-links"><button data-route="research">Research Hub</button><button data-route="assessment">Assessment</button><button data-route="game">Sound Lab</button><button data-route="dashboard">Dashboard</button></div>
+      <p>Research prototype · Not a medical or psychological diagnostic tool</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
